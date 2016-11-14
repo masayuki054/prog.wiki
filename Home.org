@@ -1,2 +1,3 @@
-* prog wiki
-Welcome to the prog wiki!
+* ソフトウェア構成論@cis.iwate-u.ac.jp の Wiki
+
+[[org-modeの書き方]]
