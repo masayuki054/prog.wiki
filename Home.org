@@ -1,3 +1,5 @@
 * ソフトウェア構成論@cis.iwate-u.ac.jp の Wiki
 
 [[org-modeの書き方]]
+
+[[学生用ページ]]
