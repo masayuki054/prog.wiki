@@ -3,3 +3,6 @@
 [[org-modeの書き方]]
 
 [[学生用ページ]]
+
+[[https://drive.google.com/open?id=1q0A0ZD6LE_RNbEisb8KrcNxZYaGxkc8bvDcTPPvlMMY][ポーカーゲームの開発状況に関するアンケート]]
+2017.01.31
